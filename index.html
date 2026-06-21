@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Projetos - Faculdade Senac</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>Observatório de Projetos Integradores</h1>
+
+        <p>
+            O projeto em questão se origina por uma demanda da Faculdade
+            Senac Pernambuco, com foco em criar um ambiente de registro
+            e consulta de PIs.
+        </p>
+
+        <input
+            type="text"
+            id="nomeProjeto"
+            placeholder="Ex: Sistema de Estoque"
+        >
+
+        <input
+             type="text"
+             id="statusProjeto"
+             placeholder="Ex: Em andamento, Finalizado, Pendente"
+        >
+
+        <input
+             type="text"
+             id="cursoProjeto"
+             placeholder="Ex: ADS, Jogos"
+        >
+
+        <input
+             type="text"
+             id="professorResponsavel"
+             placeholder="Ex: Filipe Carvalho"
+        >
+
+
+        <div class="botoes">
+
+            <button
+                class="btn-principal"
+                onclick="mostrarProjeto()"
+            >
+                Mostrar
+
+            </button>
+
+            <button
+                class="btn-secundario"
+                onclick="limparProjeto()"
+            >
+                Limpar
+
+            </button>
+
+            <button
+                class="btn-secundario"
+                onclick="limparTodos()"
+            >
+                Limpar todos os projetos
+
+            </button>
+
+        </div>
+
+        <hr>
+
+        <h2>Projetos cadastrados</h2>
+
+        <div id="listaProjetos"></div>
+
+        <p id="contadorProjetos">
+            Total de projetos: 0
+        </p>
+
+        <p id="resultado"></p>
+
+        <img
+            id="imagemProjeto"
+            src="imagens/Senac_logo.svg.png"
+        >
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
